@@ -1,46 +1,60 @@
 Algoritmo Clasificar_Matriz
+	
     Definir M, N, i, j Como Entero
     
-    Escribir "Ingrese el número de filas (M):"
+    
+    Definir elemento Como Entero 
+    
+    
+    Escribir "Ingrese el nÃºmero de filas (M):"
     Leer M
-    Escribir "Ingrese el número de columnas (N):"
+    Escribir "Ingrese el nÃºmero de columnas (N):"
     Leer N
     
+    
     Dimension MatrizEntrada[M, N]
+    
+   
+    Definir MatrizResultado Como Caracter 
     Dimension MatrizResultado[M, N]
-    Definir elemento Como Entero
+    
     
     Escribir "--- INGRESO DE VALORES A LA MATRIZ DE ENTRADA ---"
-    Para i <- 1 Hasta M Con Paso 1 Hacer
-        Para j <- 1 Hasta N Con Paso 1 Hacer
-            Escribir "Ingrese valor para la posición [", i, ",", j, "]:"
+    Para i <- 0 Hasta M - 1 Con Paso 1 Hacer // Inicio en 0
+        Para j <- 0 Hasta N - 1 Con Paso 1 Hacer // Inicio en 0
+            Escribir "Ingrese valor para la posiciÃ³n [", i, ",", j, "]:" Sin Saltar
             Leer elemento
+            
             MatrizEntrada[i, j] <- elemento
             
+            
             Si elemento MOD 2 = 0 Entonces
-                MatrizResultado[i, j] <- "P" 
+                MatrizResultado[i, j] <- "P"  
             SiNo
-                MatrizResultado[i, j] <- "I" 
+                MatrizResultado[i, j] <- "I"  
             Fin Si
         Fin Para
     Fin Para
     
-    Escribir "----------------------------------"
-    Escribir "Matriz de Entrada (Números):"
-    Para i <- 1 Hasta M Con Paso 1 Hacer
-        Para j <- 1 Hasta N Con Paso 1 Hacer
-            Escribir MatrizEntrada[i, j], " " Sin Saltar
-        Fin Para
-        Escribir ""
-    Fin Para
     
     Escribir "----------------------------------"
-    Escribir "Matriz Generada (Par/Impar):"
-    Para i <- 1 Hasta M Con Paso 1 Hacer
-        Para j <- 1 Hasta N Con Paso 1 Hacer
+    Escribir "?? Matriz de Entrada (NÃºmeros):"
+    Para i <- 0 Hasta M - 1 Con Paso 1 Hacer
+        Para j <- 0 Hasta N - 1 Con Paso 1 Hacer
+            Escribir MatrizEntrada[i, j], " " Sin Saltar
+        Fin Para
+        Escribir "" 
+		
+    Fin Para
+    
+    
+    Escribir "----------------------------------"
+    Escribir "?? Matriz Generada (Par/Impar):"
+    Para i <- 0 Hasta M - 1 Con Paso 1 Hacer
+        Para j <- 0 Hasta N - 1 Con Paso 1 Hacer
             Escribir MatrizResultado[i, j], " " Sin Saltar
         Fin Para
-        Escribir ""
+        Escribir "" 
     Fin Para
-    Escribir "                               "
+    Escribir "----------------------------------"
 FinAlgoritmo
