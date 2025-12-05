@@ -13,7 +13,7 @@ Escribir "INGRESE LOS NOMBRES Y PUNTAJES DE LOS ESTUDIANTES"
 Para i = 0 Hasta 9 Hacer
 	
 	Escribir ""
-	Escribir "-- ESTUDIANTE ", i, "--"
+	Escribir " ESTUDIANTE ", i, "--"
 	
 	Escribir Sin Saltar "Nombre de estudiante[", i, "] = "
 	Leer nombres[i]
@@ -23,7 +23,7 @@ Para i = 0 Hasta 9 Hacer
 		Leer puntaje[i]
 		
 		Si puntaje[i] < 1 O puntaje[i] > 400 Entonces
-			Escribir "Puntaje inválido. Ingrese un número entre 1 y 400."
+			Escribir "Puntaje invÃ¡lido. Ingrese un nÃºmero entre 1 y 400."
 		FinSi
 		
 	Hasta Que puntaje[i] >= 1 Y puntaje[i] <= 400
@@ -49,7 +49,7 @@ Para i = 0 Hasta 9 Hacer
 FinPara
 
 Escribir ""
-Escribir "================ RESULTADOS ================"
+Escribir " RESULTADOS                           "
 
 Escribir "El estudiante con mayor puntaje ICFES:"
 Escribir "   ", nombres[posiMax], ": ", puntaje[posiMax]
@@ -62,6 +62,6 @@ Escribir ""
 Escribir "El promedio de puntajes del grupo:"
 Escribir "   ", (suma / 10)
 
-Escribir "============================================"
+Escribir "                                  "
 
 FinAlgoritmo
