@@ -1,0 +1,24 @@
+Proceso Promedio_Gastos
+	
+	Dimension gastos[8]
+	Definir i Como Entero
+	Definir suma Como Real
+	suma <- 0
+	
+	
+	Para i <- 1 Hasta 7
+		Escribir "Ingrese el gasto del día ", i, ": "
+		Leer gastos[i]
+	FinPara
+	
+	
+	Para i <- 1 Hasta 7
+		suma <- suma + gastos[i]
+	FinPara
+	
+	
+	promedio <- suma / 7
+	
+	Escribir "El promedio de gastos semanal es: ", promedio
+	
+FinProceso
